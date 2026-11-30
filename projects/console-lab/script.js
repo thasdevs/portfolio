@@ -21,7 +21,7 @@ console.log("ภารกิจ 2: ขนมปัง 5 ชิ้น", loafTotal
 // ภารกิจ 3: ฟังก์ชันตัดเกรดด้วย if / else
 function calcGrade(score) {
   if (score >= 15) {
-    return "excelent";
+    return "excellent";
   } else if (score >= 10) {
     return "pass";
   } else {
