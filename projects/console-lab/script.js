@@ -3,8 +3,7 @@ const nickname = "ธรรศ";
 const level = 6;
 const likesCoding = true;
 console.log(
-  `ภารกิจ 1: ${nickname} ชั้น ม.${level}`,
-  `Likes to code: ${likesCoding}`
+  `ภารกิจ 1: ${nickname} ชั้น ม.${level}`, `Likes to code: ${likesCoding}`
 );
 console.log(
   "ภารกิจ 1:",
