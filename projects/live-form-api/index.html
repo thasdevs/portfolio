@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+  <title>สมัครชมรม · ET32203</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <h1>สมัครชมรมออนไลน์</h1>
+    <p>ฝึก Live Validation และดึงข้อมูลด้วย fetch</p>
+  </header>
+
+  <main class="wrap">
+    <section class="form-box" aria-labelledby="form-heading">
+      <h2 id="form-heading">ฟอร์มสมัครชมรม</h2>
+
+      <form id="club-form" novalidate>
+        <label for="nickname">ชื่อเล่น</label>
+        <input
+          id="nickname"
+          name="nickname"
+          type="text"
+          placeholder="เช่น ไอซ์"
+          aria-describedby="nickname-error"
+          required
+        >
+        <p
+          class="error-msg"
+          id="nickname-error"
+          aria-live="polite"
+        ></p>
+
+        <label for="email">อีเมล</label>
+        <input
+          id="email"
+          name="email"
+          type="text"
+          inputmode="email"
+          placeholder="เช่น ice@gmail.com"
+          aria-describedby="email-error"
+          required
+        >
+        <p
+          class="error-msg"
+          id="email-error"
+          aria-live="polite"
+        ></p>
+
+        <label for="club">ชมรม</label>
+        <select
+          id="club"
+          name="club"
+          aria-describedby="club-error"
+          required
+        >
+          <option value="">-- เลือกชมรม --</option>
+          <option value="ชมรมหุ่นยนต์">ชมรมหุ่นยนต์</option>
+          <option value="ชมรมดนตรีไทย">ชมรมดนตรีไทย</option>
+          <option value="ชมรมบอร์ดเกม">ชมรมบอร์ดเกม</option>
+        </select>
+        <p
+          class="error-msg"
+          id="club-error"
+          aria-live="polite"
+        ></p>
+
+        <label for="bio">แนะนำตัว</label>
+        <textarea
+          id="bio"
+          name="bio"
+          rows="3"
+          aria-describedby="bio-count bio-error"
+        ></textarea>
+        <span class="counter" id="bio-count">0/100</span>
+        <p
+          class="error-msg"
+          id="bio-error"
+          aria-live="polite"
+        ></p>
+
+        <button type="submit">สมัคร</button>
+      </form>
+
+      <p class="success" id="result" role="status"></p>
+      <p class="note">ใช้ข้อมูลสมมติเท่านั้น ไม่มีการส่งข้อมูลสมัคร</p>
+    </section>
+
+    <section class="api-box" aria-labelledby="api-heading">
+      <h2 id="api-heading">สมาชิกตัวอย่างจาก API</h2>
+      <p class="note">ข้อมูลสมมติจาก JSONPlaceholder</p>
+
+      <button type="button" id="reload-users">
+        โหลดอีกครั้ง
+      </button>
+
+      <p class="status" id="status" role="status"></p>
+      <div class="cards" id="user-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>ET32203 · บทที่ 7</p>
+  </footer>
+
+  <script src="form.js"></script>
+  <script src="api.js"></script>
+</body>
+</html>
